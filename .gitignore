@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environments
+.env
+
+# Editors/OS
+.vscode/
+.idea/
+Thumbs.db
+*.log
